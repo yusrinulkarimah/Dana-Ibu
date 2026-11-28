@@ -1,5 +1,5 @@
 // Isi API_URL setelah Apps Script di-deploy. API_KEY harus sama dengan Code.gs.
-const API_URL="TEMPEL_URL_WEB_APP_DI_SINI";
+const API_URL="https://script.google.com/macros/s/AKfycbx69uS4_4Ri9MRzO_Ci7DN3uUaK5kZDdlVwxmD1AV7NGHzNO1ifWxcoLXQVyRcCCXt_5A/exec";
 const API_KEY="Pericantik20";
 let db={transactions:[],accounts:[],budgets:[],categories:[],assets:[]};
 const $=id=>document.getElementById(id),money=n=>new Intl.NumberFormat('id-ID',{style:'currency',currency:'IDR',maximumFractionDigits:0}).format(Number(n)||0),today=()=>new Date().toLocaleDateString('en-CA'),month=()=>today().slice(0,7),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
