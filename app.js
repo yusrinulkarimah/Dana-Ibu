@@ -7,7 +7,7 @@
 const API_URL = "https://script.google.com/macros/s/AKfycbx69uS4_4Ri9MRzO_Ci7DN3uUaK5kZDdlVwxmD1AV7NGHzNO1ifWxcoLXQVyRcCCXt_5A/exec";
 
 // API_KEY harus sama dengan Code.gs
-const API_KEY = "RAHASIA";
+const API_KEY = "Pericantik20";
 
 let db = {
   transactions: [],
